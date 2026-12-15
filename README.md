@@ -1,0 +1,2 @@
+# cool-notes
+Study notes
